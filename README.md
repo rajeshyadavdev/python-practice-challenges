@@ -20,5 +20,5 @@ A collection of my daily Python practice problems, exercises, and solutions as I
    ```
 2. Navigate to a chapter folder and run any script:
    ```bash
-   python3 chapter-1/problem-1.py
+   python3 chapter-1/problem_1.py
    ```
