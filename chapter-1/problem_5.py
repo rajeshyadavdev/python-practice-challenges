@@ -1,10 +1,7 @@
-"""
-Ask the user to enter three
-numbers. Add together the first
-two numbers and then multiply
-this total by the third. Display the
-answer as The answer is [answer].
-"""
+# Ask the user to enter three numbers. 
+# Add together the first two numbers and then multiply this total by the third. 
+# Display the answer as The answer is [answer].
+
 
 num1: int = int(input("Enter the first number: "))
 num2: int = int(input("Enter the second number: "))

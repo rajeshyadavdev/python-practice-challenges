@@ -1,8 +1,6 @@
-"""
-There are 2,204 pounds in a kilogram. Ask the
-user to enter a weight in kilograms and convert it
-to pounds.
-"""
+# There are 2,204 pounds in a kilogram.
+# Ask the user to enter a weight in kilograms and convert it to pounds.
+
 
 weight_kg: float = float(input("Enter a weight in kilograms: "))
 weight_lb: float = weight_kg * 2.204
