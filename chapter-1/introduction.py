@@ -46,26 +46,3 @@
 
 
 
-# answer = num1 is num2 --> Compares num1 and num2 and stores the answer in a variable called answer. The answer will be True if num1 and num2 are the same object and False if they are not.
-
-# answer = num1 is not num2 --> Compares num1 and num2 and stores the answer in a variable called answer. The answer will be True if num1 and num2 are not the same object and False if they are.
-
-# answer = num1 in num2 --> Compares num1 and num2 and stores the answer in a variable called answer. The answer will be True if num1 is found in num2 and False if it is not.
-
-# answer = num1 not in num2 --> Compares num1 and num2 and stores the answer in a variable called answer. The answer will be True if num1 is not found in num2 and False if it is.
-
-# answer = num1 += num2 --> Adds num2 to num1 and stores the answer in a variable called answer.
-
-# answer = num1 -= num2 --> Subtracts num2 from num1 and stores the answer in a variable called answer.
-
-# answer = num1 *= num2 --> Multiplies num1 by num2 and stores the answer in a variable called answer.
-
-# answer = num1 /= num2 --> Divides num1 by num2 and stores the answer in a variable called answer.
-
-# answer = num1 %= num2 --> Divides num1 by num2 and stores the remainder in a variable called answer.
-
-# answer = num1 **= num2 --> Raises num1 to the power of num2 and stores the answer in a variable called answer.
-
-# answer = num1 //= num2 --> Divides num1 by num2 and stores the whole number answer in a variable called answer.
-
-
