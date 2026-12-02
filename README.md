@@ -4,13 +4,14 @@ A collection of my daily Python practice problems, exercises, and solutions as I
 
 ## 📁 Repository Structure
 
-- **`chapter-1/`**: Basic input/output, variables, data types, and string formatting.
+- **`chapter-1/`**: Basic input/output, variables, take input from user & display on screen.
 
 ## ✅ Progress Tracker
 
 | Chapter | Topic | Problems Solved |
 | :--- | :--- | :---: |
-| Chapter 1 | Basics & I/O | 2 |
+| Chapter 1 | Basics & Input/Output | 11 |
+| Chapter 2 | If-elif-else,Comparison & Logical Operators | 10 |
 
 ## 🛠️ How to Run
 
