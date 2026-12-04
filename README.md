@@ -8,7 +8,7 @@ A collection of my daily Python practice problems, exercises, and solutions as I
 - **`chapter-2/`**: Conditional statements (`if-elif-else`), comparison, and logical operators.
 - **`chapter-3/`**: Strings, string slicing, and built-in string methods.
 - **`chapter-4/`**: `for` loops, `range()`, and loop control (10 problems)
-
+- **Chapter 5**: `while` Loops & State Control (10 problems)
 
 ## ✅ Progress Tracker
 
@@ -18,6 +18,7 @@ A collection of my daily Python practice problems, exercises, and solutions as I
 | Chapter 2 | If-elif-else, Comparison & Logical Operators | 10 |
 | Chapter 3 | Strings & String Methods | 10 |
 | Chapter 4 | for loop with problems | 10 |
+| Chapter 5 | while loop with problems | 10 |
 
 ## 🛠️ How to Run
 
